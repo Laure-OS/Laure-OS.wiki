@@ -8,8 +8,11 @@ Laure OS Linux es una distribución del sistema operativo GNU/Linux basada en Ub
 Laure OS Linux incluye una selección bastante estándar de software en la versión normal, aunque existe mayor capacidad de elección con la versión Ultimate. Firefox y Google Chrome son los navegadores instalados por defecto, sin embargo Midori y Opera pueden ser instalados con bastante facilidad utilizando el gestor de paquetes Synaptic. Otros programas que vienen por defecto instalados son: Rhythmbox como reproductor de música, GIMP como editor de imágenes y LibreOffice como suite ofimática.
 
 [About.me](https://about.me/laureano-gc)
+
 [Wordpress](https://laure2020.wordpress.com/)
+
 [Web Wix](https://lau-re.wixsite.com/laure)
+
 [Youtube](https://www.youtube.com/channel/UCp3__6y1mMttj493SsEYjtw)
 
 ![](https://laure2020.files.wordpress.com/2020/06/laureos-pc2-1.jpg?w=750)
