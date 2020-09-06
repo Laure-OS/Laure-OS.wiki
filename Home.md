@@ -9,7 +9,7 @@ Laure OS Linux incluye una selección bastante estándar de software en la versi
 
 [About.me](https://about.me/laureano-gc)
 
-[Wordpress](https://laure2020.wordpress.com/)
+[Wordpress](https://lauregarciacrespo.wordpress.com/)
 
 [Web Wix](https://lau-re.wixsite.com/laure)
 
