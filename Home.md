@@ -1,6 +1,6 @@
 Welcome to the Laure-OS wiki!
 
-![](https://laure2020.files.wordpress.com/2020/06/laure32.jpg?w=1024)
+![](https://lauregarciacrespo.files.wordpress.com/2020/06/laure32.jpg?w=1024)
 
 
 Laure OS Linux es una distribución del sistema operativo GNU/Linux basada en Ubuntu y orientada principalmente a usuarios medios en GNU/Linux, pero a su vez familiarizados también con sistemas operativos intuitivos como Mac OS X o Windows. Uno de los objetivos de esta distribución es brindarle al usuario una interfaz gráfica amigable e intuitiva.
