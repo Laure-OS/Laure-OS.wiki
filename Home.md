@@ -16,7 +16,7 @@ Laure OS Linux incluye una selección bastante estándar de software en la versi
 [Youtube](https://www.youtube.com/channel/UCp3__6y1mMttj493SsEYjtw)
 
 
-![](https://youtu.be/532otbBfIIA)
+
 
 
 ![](https://lauregarciacrespo.files.wordpress.com/2020/04/distributor-logo-e1591883514369.png)
