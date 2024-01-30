@@ -1,7 +1,6 @@
 Welcome to the Aika OS wiki!
 
-![](https://soft-onion.es/wp-content/uploads/2024/01/laptopa-1024x625.png)
-![](https://soft-onion.es/wp-content/uploads/2024/01/laptopa-1024x625.png)
+![](https://files.mastodon.social/media_attachments/files/111/739/823/119/643/372/original/e85c903cc4c98b41.png)
 
 Aika OS es una distribución del sistema operativo GNU/Linux orientada principalmente a usuarios medios en GNU/Linux, pero a su vez familiarizados también con sistemas operativos intuitivos como Mac OS X o Windows. Uno de los objetivos de esta distribución es brindarle al usuario una interfaz gráfica amigable e intuitiva.
 
